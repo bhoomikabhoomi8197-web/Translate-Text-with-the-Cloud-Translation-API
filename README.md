@@ -26,11 +26,11 @@ In this hands-on lab, In this lab you use the Cloud Translation API to do the fo
 # Download the script
 
 ```
-curl -LO https://raw.githubusercontent.com/Itsabhishek7py/GoogleCloudSkillsboost/refs/heads/main/Translate%20Text%20with%20the%20Cloud%20Translation%20APII/abhiGSP049.sh
+curl -LO https://raw.githubusercontent.com/bhoomikabhoomi8197-web/Translate-Text-with-the-Cloud-Translation-API/refs/heads/main/README.sh
 
-sudo chmod +x abhiGSP049.sh
+sudo chmod +x README.sh
 
-./abhiGSP049.sh
+./README.sh
 
 ```
 
